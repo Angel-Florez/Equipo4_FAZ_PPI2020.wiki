@@ -1,7 +1,7 @@
 # Psique
 
 ## Resumen
-<p>    </p>
+<p> Psique es una aplicación movil    </p>
 
 ## Autores
 1. Marylyn Sabas Sánchez

@@ -1,7 +1,7 @@
 # Psique
 
 ## Resumen
-<p> Psique es una aplicación movil    </p>
+<p> Psique es una aplicación movil que va dirigida a personas de 16 a 40 años que consiste en desarrollar la gestión emocional por medio de conocimientos teoricos y practicos   </p>
 
 ## Autores
 1. Marylyn Sabas Sánchez

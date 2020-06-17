@@ -1,4 +1,5 @@
-## Alcance
+## Diagrama espina de pescado
+![](https://photos.google.com/photo/AF1QipON3ghFMB1kzQppwrrmN-m_0mabzD57gNQNC18X)
 <p> </p>
 
 ## Objetivo 

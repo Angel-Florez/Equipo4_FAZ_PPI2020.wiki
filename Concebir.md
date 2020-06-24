@@ -13,7 +13,7 @@ En la sociedad algunas personas se ven afectadas por su baja inteligencia emocio
 ### Contacto: Andresfelipe.restrepopatiño@iefaz.edu.co - 3226488755
 ### Responsabilidades: Hacer un correcto uso del sistema para crear un espacio de estudio con monitores u otros estudiantes ademas de tener una buena energía para los trabajo
 ### Conocimientos: Interés en la App para poder desarrollar una inteligencia emocional mas clara y que este mas acorde con mi personalidad
-##Disponibilidad: en las horas del horario estudiantil (12:00pm-6:00pm)
+### Disponibilidad: en las horas del horario estudiantil (12:00pm-6:00pm)
 
 ## Misión 
 

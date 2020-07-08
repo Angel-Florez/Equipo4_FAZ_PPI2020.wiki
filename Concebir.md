@@ -9,19 +9,37 @@ En la sociedad algunas personas se ven afectadas por su baja inteligencia emocio
 ### Nombre:
 Estudiante
 ### Función:
-Usuario
+Administrador
 ### Relevancia:
-Media
+Alta
 ### Rol en el sistema: 
-Usuario en busca de ayuda psicológica
+Controlar y dar mantenimiento a la App
 ### Contacto:
 Andresfelipe.restrepopatiño@iefaz.edu.co - 3226488755
 ### Responsabilidades:
-Hacer un correcto uso del sistema para crear un espacio de estudio con monitores u otros estudiantes ademas de tener una buena energía para los trabajo
+Dar un buen funcionamiento de la App para poder enseñar los conocimientos de esta al usuario y tener una mejor experiencia dentro de esta
 ### Conocimientos:
-Interés en la App para poder desarrollar una inteligencia emocional mas clara y que este mas acorde con mi personalidad
+Como administrador conocer completamente la App 
 ### Disponibilidad:
 en las horas del horario estudiantil (12:00pm-6:00pm)
+
+###Nombre:
+Doctora
+###Función:
+Usuario
+###Relevancia:
+Media
+###Rol en el sistema:
+buscar una herramienta que la pueda ayudar en su función como Psicóloga
+### Contacto:
+elizabethpatinoatertua@gmail.com -  3135554581
+### Responsabilidades:
+Hacer un correcto uso del sistema para crear espacio un de trabajo mucho más eficiente con pacientes, además de tener un buena energía para poder enseñar el uso de esta
+### Conocimientos:
+Interés en la App para poder desarrollar una inteligencia emocional más clara y que este más acorde con la personalidad del paciente 
+### Disponibilidad:
+Horas de trabajo  (7:00a.m a 12:00p.m)
+
 
 ## Misión 
 

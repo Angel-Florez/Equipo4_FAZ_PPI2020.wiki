@@ -23,16 +23,16 @@ Como administrador conocer completamente la App
 ### Disponibilidad:
 en las horas del horario estudiantil (12:00pm-6:00pm)
 
-###Nombre:
+### Nombre:
 Doctora
 
-###Función:
+### Función:
 Usuario
 
-###Relevancia:
+### Relevancia:
 Media
 
-###Rol en el sistema:
+### Rol en el sistema:
 buscar una herramienta que la pueda ayudar en su función como Psicóloga
 
 ### Contacto:

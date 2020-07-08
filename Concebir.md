@@ -25,12 +25,16 @@ en las horas del horario estudiantil (12:00pm-6:00pm)
 
 ###Nombre:
 Doctora
+
 ###Función:
 Usuario
+
 ###Relevancia:
 Media
+
 ###Rol en el sistema:
 buscar una herramienta que la pueda ayudar en su función como Psicóloga
+
 ### Contacto:
 elizabethpatinoatertua@gmail.com -  3135554581
 ### Responsabilidades:

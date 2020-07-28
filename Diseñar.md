@@ -6,6 +6,13 @@
 
 Como usuario quiero registrarme para poder tener acceso a las funcionalidades de la App
 
+## Criterio de aceptación
+
+1.  El usuario deberá ingresar una contraseña de mínimo 10 caracteres 
+2.  El usuario no podrá ingresar como nombre palabras inapropiadas 
+3.  El usuario deberá ingresar la contraseña dos veces para ser confirmada 
+
+
 ## 	Historia N2
 
 Como usuario quiero identificar mis emociones para conocerme a mismo y mejorar la toma de decisiones 

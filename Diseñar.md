@@ -8,6 +8,7 @@ Como usuario quiero registrarme para poder tener acceso a las funcionalidades de
 
 ## Criterio de aceptación
 
+Registro
 1.  El usuario deberá ingresar una contraseña de mínimo 10 caracteres 
 2.  El usuario no podrá ingresar como nombre palabras inapropiadas 
 3.  El usuario deberá ingresar la contraseña dos veces para ser confirmada 
@@ -16,20 +17,53 @@ Como usuario quiero registrarme para poder tener acceso a las funcionalidades de
 ## 	Historia N2
 
 Como usuario quiero identificar mis emociones para conocerme a mismo y mejorar la toma de decisiones 
+## Criterio de aceptación 
+
+Identificar las emociones
+1.  Visualizar la fecha en la cual la emoción fue seleccionada 
+2.  Deseo ver las emociones representadas por colores 
+3.  Al hacer clic sobre la emoción se muestra una definición de ella 
+
 
 ## 	Historia N3
 
 Como usuario quiero hacer uso del diario para aumentar la consciencia sobre las emociones que siento habitualmente y sus causas
 
+## Criterio de aceptación
+
+Diario
+1. visualizar la fecha en que la nota fue escrita
+2. visualizar el nombre que se le dio a la nota 
+3. visualizar la opción (+) para agregar más notas al diario 
+
+
+
 ## 	Historia N4
 
 Como usuario quiero acceder a las actividades sugeridas por la App para implementarlas en mi rutina diaria 
+
+## Criterio de aceptación 
+
+CareTips
+1.	Deseo visualizar las recomendaciones dadas por la App
+2.	Visualizar ventanas emergentes tales como “Aceptar, Cancelar, Me interesa, No me interesa”
+3.	Deseo visualizar horarios recomendados para la realización de estas actividades 
 
 
 
 
 ## 	Historia N5
-Como usuario quiero hacer uso de la arteterapia para la expresión de sentimientos y exploración de imaginación 
+Como usuario quiero hacer uso de la Arte-terapia para la expresión de sentimientos y exploración de imaginación 
+
+## Criterio de aceptación
+
+Arte-terapia
+1.	Visualizar las opciones de mándalas disponibles 
+2.	Visualizar una paleta de colores amplia 
+3.	Al finalizar él mándala se deberá mostrar la opción guardar en el dispositivo 
+
+
+
 
 
 

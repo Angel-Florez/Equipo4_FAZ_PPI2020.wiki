@@ -1,5 +1,5 @@
 # Prototipo sucio o de baja fidelidad 
-
+https://1.bp.blogspot.com/--XslckbvFlI/XyCfL3-5DYI/AAAAAAAAAcY/88EZRMZbBtohfxF8JjHby7EhBasqiS2uwCLcBGAsYHQ/s320/IMG_20200320_132413.jpg
 # Historias de usuario y Criterios de aceptación 
 
 ## 	Historia N1

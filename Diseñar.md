@@ -1,9 +1,13 @@
 # Prototipo sucio o de baja fidelidad 
 
 ![](https://1.bp.blogspot.com/--XslckbvFlI/XyCfL3-5DYI/AAAAAAAAAcY/88EZRMZbBtohfxF8JjHby7EhBasqiS2uwCLcBGAsYHQ/s320/IMG_20200320_132413.jpg)
-
 ![](https://1.bp.blogspot.com/-FHjZuKlPjbk/XyCfP4srygI/AAAAAAAAAcc/QdGir30gCvEXVLeKurb5zhr5miwXGMcVACLcBGAsYHQ/s320/IMG_20200320_132429.jpg)
-
+![](https://1.bp.blogspot.com/-2zW2KebYIcE/XyCfS1lULlI/AAAAAAAAAcg/dcKOPdZoVKk-F5N2rfKOaIwyPrfRktkTwCLcBGAsYHQ/s320/IMG_20200320_132445.jpg)
+![](https://1.bp.blogspot.com/--uCwxA4olR4/XyCfVUxaezI/AAAAAAAAAck/BplnMFiCcoA6W_BMPIbL3rTGMfIj3G15QCLcBGAsYHQ/s320/IMG_20200320_132458.jpg)
+![](https://1.bp.blogspot.com/-SmxWhi5DRHU/XyCfYGGBU-I/AAAAAAAAAco/a5xzR9JaL7MSiDnQE6FgzXQ1Aq0OYNRXwCLcBGAsYHQ/s320/IMG_20200320_132510.jpg)
+![](https://1.bp.blogspot.com/-oAvcNp7mM2U/XyCfbpktgRI/AAAAAAAAAcw/fQ61PJ3XWH0AeYdJc4ThIqXhQ2LjZI27ACLcBGAsYHQ/s320/IMG_20200320_132526.jpg)
+![](https://1.bp.blogspot.com/-kRzTJG45QIo/XyCfeuPoNdI/AAAAAAAAAc0/LNLpcgnw524uLwVw73oFw2h5s8OkWyJbQCLcBGAsYHQ/s320/IMG_20200320_132543.jpg)
+![](https://1.bp.blogspot.com/-h3rZXc1RS5k/XyCfgEIeU3I/AAAAAAAAAc4/lapJhJMwNZYe_99thKCGPgfr2_V5HQRSQCLcBGAsYHQ/s320/IMG_20200320_132556.jpg)
 # Historias de usuario y Criterios de aceptación 
 
 ## 	Historia N1

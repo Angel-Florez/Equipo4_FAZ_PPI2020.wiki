@@ -2,8 +2,11 @@
 
 # Historias de usuario y Criterios de aceptación 
 ## 1.	Historia N1
-Como usuario
+
+   Como usuario
+
 Quiero registrarme
+
 Para poder tener acceso a las funcionalidades de la App
 
 2.	Historia N2

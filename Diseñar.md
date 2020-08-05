@@ -10,7 +10,7 @@
 ![](https://1.bp.blogspot.com/-h3rZXc1RS5k/XyCfgEIeU3I/AAAAAAAAAc4/lapJhJMwNZYe_99thKCGPgfr2_V5HQRSQCLcBGAsYHQ/s320/IMG_20200320_132556.jpg)
 # Historias de usuario y Criterios de aceptación 
 
-## 	Historia N1
+## 	Escenario 1
 
 Como usuario quiero registrarme para poder tener acceso a las funcionalidades de la App
 
@@ -22,7 +22,7 @@ Registro
 3.  El usuario deberá ingresar la contraseña dos veces para ser confirmada 
 
 
-## 	Historia N2
+## 	Escenario 2
 
 Como usuario quiero identificar mis emociones para conocerme a mismo y mejorar la toma de decisiones 
 
@@ -34,7 +34,7 @@ Identificar las emociones
 3.  Al hacer clic sobre la emoción se muestra una definición de ella 
 
 
-## 	Historia N3
+## 	Escenario 3
 
 Como usuario quiero hacer uso del diario para aumentar la consciencia sobre las emociones que siento habitualmente y sus causas
 
@@ -47,7 +47,7 @@ Diario
 
 
 
-## 	Historia N4
+## 	Escenario 4
 
 Como usuario quiero acceder a las actividades sugeridas por la App para implementarlas en mi rutina diaria 
 
@@ -61,7 +61,7 @@ CareTips
 
 
 
-## 	Historia N5
+## 	Escenario 5
 Como usuario quiero hacer uso de la Arte-terapia para la expresión de sentimientos y exploración de imaginación 
 
 ## Criterios de aceptación

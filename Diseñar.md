@@ -72,11 +72,6 @@ Arte-terapia
 3.	Al finalizar él mándala se deberá mostrar la opción guardar en el dispositivo 
 
 
-
-
-
-
-
 # Mapa de historia de usuarios 
 
 # Prototipo de alta fidelidad 

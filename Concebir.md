@@ -46,7 +46,7 @@ Interés en la App para poder desarrollar una inteligencia emocional más clara 
 Horas de trabajo  (7:00a.m a 12:00p.m)
 
 ## Misión 
-PSIQUE será reconocida regionalmente por la comunidad para el 2022 como una app efeciente y de excelente calidad en sus servicios de asesoría psicológica
+PSIQUE será reconocida regionalmente por la comunidad para el 2022 como una Aplicacion efeciente y de excelente calidad en sus servicios de asesoría psicológica.
 ## Tablero de Vision
 [Tablero de Vision](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/Tablero%20de%20Vision.docx)
 ## Visión del producto

@@ -48,6 +48,6 @@ Horas de trabajo  (7:00a.m a 12:00p.m)
 
 
 ## Misión 
-[Tablero de Vision](TablerodeVision.docx)
+
 ## Visión del producto
 Es un servicio para personas que buscan ayuda psicológica o acompañamiento emocional,se llama PSIQUE y es una aplicación móvil que le permitirá al usuario recibir asesoría emocional sin la necesidad de pedir una cita previa,a diferencia de servicios de psicología en linea que son de pago y limitados por un horario de atención.

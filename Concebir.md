@@ -54,5 +54,6 @@ Es un servicio para personas que buscan ayuda psicológica o acompañamiento emo
 ## Mapa historia de usuarios
 ![Mapa Historia de Usuarios](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/MAPA%20HISTORIAS%20DE%20USUSARIOS.jpeg)
 ## Flujo de Tareas
+https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/Flujo%20de%20tarea.jpg
 ## Cuadro de Objetos
 ![Cuadro de Objetos](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/Cuadro%20de%20Objetos.jpg)

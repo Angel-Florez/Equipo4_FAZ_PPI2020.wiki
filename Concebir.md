@@ -48,7 +48,7 @@ Horas de trabajo  (7:00a.m a 12:00p.m)
 ## Misión 
 PSIQUE será reconocida regionalmente por la comunidad para el 2022 como una Aplicacion efeciente y de excelente calidad en sus servicios de asesoría psicológica.
 ## Tablero de Vision
-[Tablero de Vision](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/Tablero%20de%20Vision.docx)
+![Tablero de Vision](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/Tablero%20de%20Viion.jpg)
 ## Visión del producto
 Es un servicio para personas que buscan ayuda psicológica o acompañamiento emocional,se llama PSIQUE y es una aplicación móvil que le permitirá al usuario recibir asesoría emocional sin la necesidad de pedir una cita previa,a diferencia de servicios de psicología en linea que son de pago y limitados por un horario de atención.
 ## Mapa historia de usuarios

@@ -78,5 +78,8 @@ Arte-terapia
 
 ## Flujo de Tareas
 (![Flujo de tareas](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/Flujo%20de%20tarea.jpg)
+
+## Cuadro de Objetos
+![Cuadro de Objetos](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/Cuadro%20de%20Objetos.jpg)
 # Prototipo de alta fidelidad 
 https://marvelapp.com/prototype/23d1dj6g/screen/69626704

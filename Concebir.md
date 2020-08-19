@@ -52,5 +52,4 @@ PSIQUE será reconocida regionalmente por la comunidad para el 2022 como una Apl
 ## Visión del producto
 Es un servicio para personas que buscan ayuda psicológica o acompañamiento emocional,se llama PSIQUE y es una aplicación móvil que le permitirá al usuario recibir asesoría emocional sin la necesidad de pedir una cita previa,a diferencia de servicios de psicología en linea que son de pago y limitados por un horario de atención.
 ## Validaciones de 5 usuarios
-[Validacion](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/VALIDACIONES.jpg)
-
+![validaciones](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/VALIDACIONES.jpg)

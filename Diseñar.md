@@ -77,7 +77,7 @@ Arte-terapia
 
 
 ## Flujo de Tareas
-(![Flujo de tareas](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/Flujo%20de%20tarea.jpg)
+![Flujo de Tareas](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/Flujo%20de%20tareas%20psique.png)
 
 ## Cuadro de Objetos
 ![Cuadro de Objetos](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/Cuadro%20de%20Objetos.jpg)

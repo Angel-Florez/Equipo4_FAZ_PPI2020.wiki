@@ -72,7 +72,11 @@ Arte-terapia
 3.	Al finalizar él mándala se deberá mostrar la opción guardar en el dispositivo 
 
 
-# Mapa de historia de usuarios 
+## Mapa de historia de usuarios 
+[Mapa H.U](![Mapa Historia de Usuarios](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/MAPA%20HISTORIAS%20DE%20USUSARIOS.jpeg))
 
+
+## Flujo de Tareas
+[Flujo de tarea](![Flujo de tareas](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/Flujo%20de%20tarea.jpg))
 # Prototipo de alta fidelidad 
 https://marvelapp.com/prototype/23d1dj6g/screen/69626704

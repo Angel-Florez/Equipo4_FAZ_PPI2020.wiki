@@ -3,7 +3,8 @@
 ![](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/Diagrama%20espina%20de%20pescado.png?raw=true)
 
 ## Declaración situación de problema 
-En la sociedad algunas personas se ven afectadas por su baja inteligencia emocional en las relaciones sociales, a nivel laboral, esto es causado por poco interés en su estabilidad emocional y por darle más importancia al intelecto racional y lógico. Se ha comprobado que una gran parte de los problemas que afectan a la sociedad desde hace años y hasta hoy, tienen un trasfondo emocional, debido a que un considerable porcentaje de la población se les dificulta reconocer y manejar adecuadamente sus emociones.
+La mayoría de las personas no le dan importancia al control o al conocimiento de sus emociones, pues consideran más importante la inteligencia general, No, obstante investigadores y científicos hallaron hace unos años que las capacidades y habilidades necesarias para el éxito eran otras. Y es que gran parte de las decisiones que tomamos son influenciadas en mayor o menor grado por la emociones. existen diversos factores que generan una baja inteligencia emocional dentro de ellos influye la historia de vida de cada quien, otro factor es la baja tolerancia a la frustración, ya que una persona con este problema, no puede desarrollar algún tipo de habilidad emocional. Se ha demostrado que el coeficiente intelectual incide máximo el 20% del resultado y la forma como nos relacionamos con los demás, representa el 80%.
+
 ## Identificación de los interesados 
 ### Nombre:
 Estudiante

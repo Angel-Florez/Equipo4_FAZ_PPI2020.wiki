@@ -1,2 +1,2 @@
-# MER Psique.
+[Script-BD](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/SCR_Psique.sql)# MER Psique.
 ![Diagrama-MER-Psique](https://github.com/Angel-Florez/Equipo4_FAZ_PPI2020/blob/master/MERPSIQUE.png)
